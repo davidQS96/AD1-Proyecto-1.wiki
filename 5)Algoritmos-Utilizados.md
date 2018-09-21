@@ -9,11 +9,21 @@ El algoritmo utilizado para encontrar poligonos en el "grid" dentro de otros pol
 Algoritmo para buscar líneas en la malla:
 - Hacer una lista con todos los puntos que se encuentren utilizados en la malla.
 - Con el primer punto de la lista, revisar todos los otros puntos con las siguentes fórmulas:\
-   *revisar el siguente si (x1 == x2) y (y1 == y2)\
-   *Línea horizontal si (x1 == x2) y (y1+1 == y2)\
-   *línea Verticar si (x1+1 == x2) y (y1 == y2)\
-   *Líneas verticales si (x1+1 == x2) y (y1+1 == y2) ó (x1-1 == x2) y (y1-1 == y2)\
-- Si se obtiene alguno de estos resultados es correcto se guarda en una lista de lados
-- Se repite con el siguente punto, hasta acabar con la lista.
+       *revisar el siguente si (x1 == x2) y (y1 == y2)\
+       *Línea horizontal si (x1 == x2) y (y1+1 == y2)\
+       *línea Verticar si (x1+1 == x2) y (y1 == y2)\
+       *Líneas verticales si (x1+1 == x2) y (y1+1 == y2) ó (x1-1 == x2) y (y1-1 == y2)\
+- Si se obtiene alguno de estos resultados es correcto se guarda en una lista de lados, llamado ListSides, además esta guarda el primer punto que encontró como strart y el segundo encontrado como finish.
+- Se repiten pasos anteriores con el siguente punto, hasta acabar con la lista.
+**NOTA:** Cundo una figura tiene en alguno de sus lados un triángulo con su hipotenusa con pendiente positiva, este algoritmo no funciona, que que su, por la forma en que el algoritmo de busqueda de líeas esta hecho, pondrá el inicio donde devería ser el final y viceversa, por lo tanto estos se crearán con el start en finish y finish en start. (Este problema aparecio a la hora de crear el algoritmo de buqueda de Polígonos).
 
-Algoritmo para buscar Polígonos en la malla:
+Algoritmo para buscar Polígonos en la malla:\
+Para encontrar poligonos se utiliza la lista previamente creada de líneas, esta revisara esta lista y no la malla. El algoritmo funciona de la siguiente manera:
+- Primero comienza con el primer elemento de la lista.
+- A este, se le apica un algoritmo, el cual busca en la lista de Lados(ListSides), uno que tenga como punto start el mismo del que esta en revision, pero con diferente finish, para que no sea el mismo. Si este lado existe, se guarda en una variable, además, si existe significa que tenemos una esquina de la figura.
+- A los dos lados guardados, se les aplica una funcion a cada uno, consiste en:\
+           * Buscar un side que tenga como start el finish del lado investigado\
+           * Si hay un side con estas caracteristicas se busca otro, pero ahora usando como referencia el side encontrado\
+           * Esto se hace hasta que cada no exista otro side con las mismas caracteristicas.
+- Cuando se terminaron de verificar los dos lados, vamos a terminar con dos lados más, los cuales son los lados que cumplen con las caracteristicas anteriores, si estas no son nulas, y sus finish son el mismo punto, hemos encontrado la esquina opuesta del polígono. Por lo tanto se forma una figura.
+-Los lados encontrados se les asigna un estado de en uso, para contar puntos y utilizar información para otras funciones.
