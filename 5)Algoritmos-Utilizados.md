@@ -1,4 +1,4 @@
-# Algoritmos Utilizados
+# Algoritmos de Lógica del Juego
 
 El algoritmo utilizado para encontrar poligonos en el "grid" dentro de otros poligonos es el siguiente: 
 - Se inicia con una lista que contiene las coordenadas del poligono y las coordenadas de los dots a analizar.
@@ -27,3 +27,54 @@ Para encontrar poligonos se utiliza la lista previamente creada de líneas, esta
            * Esto se hace hasta que cada no exista otro side con las mismas caracteristicas.
 - Cuando se terminaron de verificar los dos lados, vamos a terminar con dos lados más, los cuales son los lados que cumplen con las caracteristicas anteriores, si estas no son nulas, y sus finish son el mismo punto, hemos encontrado la esquina opuesta del polígono. Por lo tanto se forma una figura.
 -Los lados encontrados se les asigna un estado de en uso, para contar puntos y utilizar información para otras funciones.
+
+# Algoritmos de Interfaz Gráfica
+
+Algoritmo para dibujar los puntos en el lugar correspondiente
+
+* Se utilizará la siguiente nomenclatura para poder explicar el algoritmo:
+* * Width (w): largo del área de juego.
+* * Height (h): alto del área de juego.
+* * Padding X (padX): margen horizontal entre extremo del área de juego y la matriz de puntos.
+* * Padding Y (padY): margen vertical entre extremo del área de juego y la matriz de puntos.
+* * Distance X (distX): distancia horizontal entre todos los puntos.
+* * Distance Y (distY): distancia vertical entre todos los puntos.
+* * Number of rows (rowNum): número de filas en matriz de puntos.
+* * Number of columns (colNum): número de columnas en matriz de puntos.
+* * Current row (row): fila del punto a dibujar.
+* * Current column (col): columna del punto a dibujar.
+* * Position X (posX): posición en X del punto que se quiere dibujar.
+* * Position Y (posY): posición en Y del punto que se quiere dibujar.
+
+Se genera aleatoriamente colNum y rowNum, dentro de un rango predefinido.
+
+w y h se determinan según sea el tamaño de la ventana.
+
+padX y padY son constantes.
+
+distX y distY se determinan según las dimensiones de w y h. Para distX, se le resta al ancho del área de juego el márgen que se desea que es 2 * padX, y ese valor se divide entre las celdas que caben en ese espacio, el cual es colNum - 1:
+distX = round((w - 2 * padX)/(colNum - 1))
+
+Igual con distY:
+distY = round((h - 2 * padY)/(rowNum - 1))
+
+Para determinar posición del punto a dibujar respecto a la esquina superior izquierda, se debe revisar cada punto por fila y por columna, y se dibujan, en el ejemplo de posición horizontal, una distancia de margen horizontal más la columna actual por la distancia horizontal entre puntos:
+posX = padX + distX * col
+
+Igual para posY:
+posY = padY + distY * row
+
+Algoritmo para 
+
+
+
+
+
+
+
+
+
+
+
+
+
