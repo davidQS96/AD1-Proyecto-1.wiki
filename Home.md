@@ -3,7 +3,7 @@
 **Algoritmos y Estructuras de Datos I (CE 1103)**\
 **Profesor:**\
 Isaac Ramirez Herrera\
-**Estuiantes:**\
+**Estudiantes:**\
 Jonathan Gonzalez Sanchez **/** 2018118336\
 David Quesada Solís **/** 2015100428\
 José Adrián Trejos Salazar **/** 2018227322\
