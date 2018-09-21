@@ -85,7 +85,12 @@ Para encontrar poligonos se utiliza la lista previamente creada de líneas, esta
     *  (mouseX + distX / 2) % distX > (distX - allowX)/2
   * mouseX debe ser menor al offset derecho:
     * (mouseX + distX / 2) % distX < (distX + allowX)/2
- 
+
+* Igualmente con el eje vertical:
+  * mouseY debe ser mayor al offset superior (Y menor):
+    *  (mouseY + distY / 2) % distY > (distY - allowY)/2
+  * mouseY debe ser menor al offset inferior (Y mayor):
+    * (mouseY + distY / 2) % distY < (distY + allowY)/2
 
 
 
