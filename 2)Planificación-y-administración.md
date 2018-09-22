@@ -9,11 +9,11 @@
 
 1. Jonathan Gonzalez:
 Cliente y Servidor
-Clases:
-*-Server
+Clases:\
+*-Server\
 **-BufferedReader
 **-PrintWriter
-*-Client
+*-Client\
 **-BufferedReader
 **-PrintWriter
 
