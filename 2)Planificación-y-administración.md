@@ -8,10 +8,13 @@
 ### e) Asignación de tareas a cada miembro:
 
 1. Jonathan Gonzalez:
-Clases Cliente, Serivdor
+Cliente y Servidor
 
 2. David Quesada:
 Gui
 
-3. Adrián Trejos;
+3. Adrián Trejos:
 Lógica Servidor
+    Clases:
+     *-Board -Dot -Game -List -ListDots -ListList -ListNodoDot -ListSides -Nodo -NodoDot      -NodoList -Player -Side
+Hacer una matriz con listas anidadas, buscar líneas y poligonos.
