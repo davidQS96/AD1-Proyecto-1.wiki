@@ -6,3 +6,12 @@
 ### c) Plan de iteraciones que agrupan cada bloque de historias de usuario (Desarrollo incremental):
 ### d) Descomposición de cada user story en tareas:
 ### e) Asignación de tareas a cada miembro:
+
+1. Jonathan Gonzalez:
+Clases Cliente, Serivdor
+
+2. David Quesada:
+Gui
+
+3. Adrián Trejos;
+Lógica Servidor
