@@ -7,15 +7,11 @@
 ### d) Descomposición de cada user story en tareas:
 ### e) Asignación de tareas a cada miembro:
 
-1. Jonathan Gonzalez:
-Cliente y Servidor
-Clases:\
-*-Server\
-**-BufferedReader
-**-PrintWriter\
-*-Client\
-**-BufferedReader
-**-PrintWriter\
+1. Jonathan Gonzalez:\
+Cliente y Servidor\
+Clases:
+    * -Server -BufferedReader -PrintWriter -Client -BufferedReader -PrintWriter\
+Objetivo General:\
 Hacer un servidor que sea capaz de vincular a 2 clientes a un juego y ademas responder a comandos de de UPDATE por parte de sus clientes.
 Los clientes son capaces de leer el String enviado por el servidor y pasarselos a la interfaz grafica para que esta actua sobre ellos.
 
@@ -25,11 +21,14 @@ Los clientes son capaces de leer el String enviado por el servidor y pasarselos 
 Gui
 Clases:\
     * -GUI -Main -MainMenuController -ConnOptController -GameControler\
-Interfaz Gráfica
+Objetivo General:\
+Implementar interfaz gráfica, utilizando JavaFX, que sea capaz de dibujar una malla de puntos, y ser capaz de interpretar Strings que son enviados desde el cliente, para modificar la malla. 
+
 
 3. Adrián Trejos:
 Lógica Servidor
     Clases:\
      * -Board -Dot -Game -List -ListDots -ListList -ListNodoDot -ListSides -Nodo -NodoDot\
       -NodoList -Player -Side\
+Objetivo General:\
 Hacer una matriz con listas anidadas, buscar líneas y poligonos.
