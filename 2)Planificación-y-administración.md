@@ -31,4 +31,4 @@ Lógica Servidor\
      * -Board -Dot -Game -List -ListDots -ListList -ListNodoDot -ListSides -Nodo -NodoDot\
       -NodoList -Player -Side\
 Objetivo General:\
-Hacer una matriz con listas anidadas, buscar líneas y poligonos.
+Hacer una matriz con listas anidadas, en esta lista se va a poder buscar líneas y Poligonos, además de bloquear puntos dentros de las figuras y sumar puntos a los dueños de las figuras.
