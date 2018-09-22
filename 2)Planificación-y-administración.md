@@ -9,6 +9,15 @@
 
 1. Jonathan Gonzalez:
 Cliente y Servidor
+Clases:
+*-Server
+**-BufferedReader
+**-PrintWriter
+*-Client
+**-BufferedReader
+**-PrintWriter
+
+
 
 2. David Quesada:
 Gui
