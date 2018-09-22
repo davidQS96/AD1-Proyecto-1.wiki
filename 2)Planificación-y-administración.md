@@ -19,6 +19,6 @@ Interfaz Gráfica
 3. Adrián Trejos:
 Lógica Servidor
     Clases:\
-     *-Board -Dot -Game -List -ListDots -ListList -ListNodoDot -ListSides -Nodo -NodoDot\
+     * -Board -Dot -Game -List -ListDots -ListList -ListNodoDot -ListSides -Nodo -NodoDot\
       -NodoList -Player -Side\
 Hacer una matriz con listas anidadas, buscar líneas y poligonos.
