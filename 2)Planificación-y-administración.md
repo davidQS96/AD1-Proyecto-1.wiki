@@ -19,7 +19,7 @@ Los clientes son capaces de leer el String enviado por el servidor y pasarselos 
 
 2. David Quesada:
 Gui
-Clases:\
+Clases:
     * -GUI -Main -MainMenuController -ConnOptController -GameControler\
 Objetivo General:\
 Implementar interfaz gráfica, utilizando JavaFX, que sea capaz de dibujar una malla de puntos, y ser capaz de interpretar Strings que son enviados desde el cliente, para modificar la malla. 
@@ -27,7 +27,7 @@ Implementar interfaz gráfica, utilizando JavaFX, que sea capaz de dibujar una m
 
 3. Adrián Trejos:
 Lógica Servidor
-    Clases:\
+    Clases:
      * -Board -Dot -Game -List -ListDots -ListList -ListNodoDot -ListSides -Nodo -NodoDot\
       -NodoList -Player -Side\
 Objetivo General:\
