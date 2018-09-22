@@ -6,6 +6,7 @@
 
 [Distribución de historias de usuario por criticalidad](https://drive.google.com/file/d/1rV4QOOb3Z3QhHaXB_sdlaiv5W5bto9io/view?usp=sharing)
 ### c) Plan de iteraciones que agrupan cada bloque de historias de usuario (Desarrollo incremental):
+[Plan de Iteracion](https://drive.google.com/file/d/1x8qxcehQJVvW93D-ZTS7o2ibjektig7U/view?usp=sharing)
 ### d) Descomposición de cada user story en tareas:
 ### e) Asignación de tareas a cada miembro:
 
