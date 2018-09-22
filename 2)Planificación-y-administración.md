@@ -3,6 +3,8 @@
 ### a) Lista de features e historias de usuario:
 [Historias de Usuario Excel](https://docs.google.com/spreadsheets/d/1M_h00--W0Mlz1iqJnfBHbTvg8ouYZt8uIzer7p9T_XU/edit?usp=sharing)
 ### b) Distribución de historias de usuario por criticalidad:
+
+[Distribución de historias de usuario por criticalidad](https://drive.google.com/file/d/1rV4QOOb3Z3QhHaXB_sdlaiv5W5bto9io/view?usp=sharing)
 ### c) Plan de iteraciones que agrupan cada bloque de historias de usuario (Desarrollo incremental):
 ### d) Descomposición de cada user story en tareas:
 ### e) Asignación de tareas a cada miembro:
