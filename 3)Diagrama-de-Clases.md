@@ -1,1 +1,1 @@
-![Diagrama UML](https://drive.google.com/file/d/1fpxXcHmst_GvOb2wmT-hztbK9y6ZvDmD/view?usp=sharing)
+![Diagrama UML de Clases](https://drive.google.com/file/d/1fpxXcHmst_GvOb2wmT-hztbK9y6ZvDmD/view?usp=sharing)
