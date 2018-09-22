@@ -15,7 +15,7 @@ Clases:\
 **-PrintWriter\
 *-Client\
 **-BufferedReader
-**-PrintWriter
+**-PrintWriter\
 Hacer un servidor que sea capaz de vincular a 2 clientes a un juego y ademas responder a comandos de de UPDATE por parte de sus clientes.
 Los clientes son capaces de leer el String enviado por el servidor y pasarselos a la interfaz grafica para que esta actua sobre ellos.
 
