@@ -12,9 +12,13 @@ Cliente y Servidor
 
 2. David Quesada:
 Gui
+Clases:\
+    * -GUI -Main -MainMenuController -ConnOptController -GameControler\
+Interfaz Gráfica
 
 3. Adrián Trejos:
 Lógica Servidor
     Clases:\
-     *-Board -Dot -Game -List -ListDots -ListList -ListNodoDot -ListSides -Nodo -NodoDot      -NodoList -Player -Side\
+     *-Board -Dot -Game -List -ListDots -ListList -ListNodoDot -ListSides -Nodo -NodoDot\
+      -NodoList -Player -Side\
 Hacer una matriz con listas anidadas, buscar líneas y poligonos.
